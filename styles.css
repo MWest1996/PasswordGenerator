@@ -1,0 +1,80 @@
+:root{
+    --pink: #ffc0cb;
+    --dark-pink: #B38693;
+    --yellow: #fffbc0;
+    --olive: #b3b086;
+    --blue: #c0ddff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background: linear-gradient(to right bottom, var(--blue), var(--pink));
+    font-weight: 600;
+}
+
+.wrapper{
+    border: .5px solid white;
+    border-radius: 10px;
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: transparent;
+    align-items: center;
+    box-shadow: 8px 8px 4px #909090, 8px 8px 0px #575757;
+}
+
+h1 {
+    margin-block: 5px;
+    font-size: 1.4rem;
+}
+
+.passBox{
+    width: 250px;
+    height: 35px;
+    margin: auto;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    text-overflow: ellipsis;
+}
+
+input[type=range]{
+    width: 275px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    width: 275px;
+    margin: .35rem;
+}
+
+.row p, .row label{
+    flex-basis: 100%;
+}
+
+.genButton{
+    border: none;
+    outline: none;
+    background-color: var(--yellow);
+    padding: 12px 24px;
+    color: black;
+    cursor: pointer;
+    margin-block: 8px;
+    border-radius: 5px;
+}
